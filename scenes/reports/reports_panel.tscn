@@ -1,0 +1,290 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/reports/reports_panel.gd" id="1_script"]
+
+[node name="ReportsPanel" type="ScrollContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+script = ExtResource("1_script")
+
+[node name="Pad" type="MarginContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="Content" type="VBoxContainer" parent="Pad"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="ReportCard" type="PanelContainer" parent="Pad/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/ReportCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BattleSectionTitle" type="Label" parent="Pad/Content/ReportCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "[BATALLA] HISTORIAL DE COMBATES Y PROTECCIÓN DE FRONTERA"
+
+[node name="BattleFilterRow" type="HFlowContainer" parent="Pad/Content/ReportCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 5
+
+[node name="BattleEnemyFilter" type="OptionButton" parent="Pad/Content/ReportCard/VBox/BattleFilterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 34)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="BattleOutcomeFilter" type="OptionButton" parent="Pad/Content/ReportCard/VBox/BattleFilterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 34)
+layout_mode = 2
+clip_text = true
+
+[node name="BattleSearchInput" type="LineEdit" parent="Pad/Content/ReportCard/VBox/BattleFilterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 34)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Buscar región o enemigo..."
+
+[node name="SelectorRow" type="HBoxContainer" parent="Pad/Content/ReportCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Lbl" type="Label" parent="Pad/Content/ReportCard/VBox/SelectorRow"]
+layout_mode = 2
+text = "Historial:"
+
+[node name="ReportSelector" type="OptionButton" parent="Pad/Content/ReportCard/VBox/SelectorRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="OpenPopupBtn" type="Button" parent="Pad/Content/ReportCard/VBox/SelectorRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 40)
+layout_mode = 2
+text = "Abrir Popup"
+
+[node name="ReportHeader" type="Label" parent="Pad/Content/ReportCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "NINGÚN ASALTO REGISTRADO"
+
+[node name="ReportTruceBanner" type="PanelContainer" parent="Pad/Content/ReportCard/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="ReportTruceLabel" type="Label" parent="Pad/Content/ReportCard/VBox/ReportTruceBanner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "PROTECCIÓN DE FRONTERA"
+
+[node name="ReportDetails" type="Label" parent="Pad/Content/ReportCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Detalles del combate"
+
+[node name="TradeIncidentsCard" type="PanelContainer" parent="Pad/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/TradeIncidentsCard"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Title" type="Label" parent="Pad/Content/TradeIncidentsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "REGISTRO DE SUCESOS (BATALLA · COMERCIO · LOGÍSTICA · MAGIA)"
+
+[node name="IncidentFilterRow" type="HFlowContainer" parent="Pad/Content/TradeIncidentsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 5
+
+[node name="TradeIncidentsBox" type="VBoxContainer" parent="Pad/Content/TradeIncidentsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="AlertCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/AlertCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AlertTitle" type="Label" parent="Pad/Content/AlertCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ALERTA DE PATRÓN PARA EL CLAN"
+
+[node name="AlertTextEdit" type="TextEdit" parent="Pad/Content/AlertCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 136)
+layout_mode = 2
+editable = false
+wrap_mode = 1
+placeholder_text = "Aquí aparecerá la alerta estructurada tras tu primer combate..."
+
+[node name="AlertBtnRow" type="HFlowContainer" parent="Pad/Content/AlertCard/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 6
+
+[node name="CopyAlertButton" type="Button" parent="Pad/Content/AlertCard/VBox/AlertBtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Copiar alerta"
+
+[node name="PublishAlertBtn" type="Button" parent="Pad/Content/AlertCard/VBox/AlertBtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Publicar en Foro"
+
+[node name="CopyFeedback" type="Label" parent="Pad/Content/AlertCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = ""
+
+[node name="ForumCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/ForumCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ForumTitle" type="Label" parent="Pad/Content/ForumCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "FORO Y COORDINACIÓN DEL CLAN (TEMPORADA)"
+
+[node name="SyncMetaLabel" type="Label" parent="Pad/Content/ForumCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "Temporada S1 · Rev.1"
+
+[node name="SyncControlsRow" type="HFlowContainer" parent="Pad/Content/ForumCard/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 6
+
+[node name="SyncNowBtn" type="Button" parent="Pad/Content/ForumCard/VBox/SyncControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Sincronizar"
+
+[node name="SyncModeBtn" type="Button" parent="Pad/Content/ForumCard/VBox/SyncControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Modo: Local Sim"
+
+[node name="FilterRow" type="HBoxContainer" parent="Pad/Content/ForumCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Lbl" type="Label" parent="Pad/Content/ForumCard/VBox/FilterRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Filtrar:"
+
+[node name="ForumFilterOption" type="OptionButton" parent="Pad/Content/ForumCard/VBox/FilterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="ForumThreadsBox" type="VBoxContainer" parent="Pad/Content/ForumCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Sep" type="HSeparator" parent="Pad/Content/ForumCard/VBox"]
+layout_mode = 2
+
+[node name="ComposeTitle" type="Label" parent="Pad/Content/ForumCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Nueva nota táctica para el clan:"
+
+[node name="ForumCatOption" type="OptionButton" parent="Pad/Content/ForumCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+clip_text = true
+
+[node name="ForumTitleInput" type="LineEdit" parent="Pad/Content/ForumCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+placeholder_text = "Título (ej. Coordinar ataque a Paso Espectral)..."
+
+[node name="ForumBodyInput" type="TextEdit" parent="Pad/Content/ForumCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+wrap_mode = 1
+placeholder_text = "Detalle diplomático, comercial u objetivo de temporada..."
+
+[node name="ForumPostBtn" type="Button" parent="Pad/Content/ForumCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Publicar nota en el Foro"
+
+[node name="ChroniclesCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/ChroniclesCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="Pad/Content/ChroniclesCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "CRÓNICAS DE TEMPORADA"
+
+[node name="ChroniclesBox" type="VBoxContainer" parent="Pad/Content/ChroniclesCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5

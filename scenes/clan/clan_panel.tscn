@@ -1,0 +1,283 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/clan/clan_panel.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_food.svg" id="2_food"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_stone.svg" id="3_stone"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_wood.svg" id="4_wood"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_gold.svg" id="5_gold"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_base.svg" id="6_base"]
+
+[node name="ClanPanel" type="ScrollContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+script = ExtResource("1_script")
+
+[node name="Pad" type="MarginContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="Content" type="VBoxContainer" parent="Pad"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="BaseCard" type="PanelContainer" parent="Pad/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/BaseCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TitleRow" type="HBoxContainer" parent="Pad/Content/BaseCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Icon" type="TextureRect" parent="Pad/Content/BaseCard/VBox/TitleRow"]
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+texture = ExtResource("6_base")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BaseStatusLabel" type="Label" parent="Pad/Content/BaseCard/VBox/TitleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "BASE DEL CLAN: BASTIÓN DE CENIZA"
+
+[node name="BaseDetailLabel" type="Label" parent="Pad/Content/BaseCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Integridad 100/100"
+
+[node name="BaseActionBtn" type="Button" parent="Pad/Content/BaseCard/VBox"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Reforzar / Refundar Base"
+
+[node name="ReserveHeader" type="Label" parent="Pad/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "RESERVA COMÚN DEL CLAN"
+
+[node name="FoodCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Pad/Content/FoodCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="TextureRect" parent="Pad/Content/FoodCard/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("2_food")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FoodSummary" type="Label" parent="Pad/Content/FoodCard/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Alimento"
+
+[node name="StoneCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Pad/Content/StoneCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="TextureRect" parent="Pad/Content/StoneCard/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("3_stone")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StoneSummary" type="Label" parent="Pad/Content/StoneCard/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Piedra"
+
+[node name="WoodCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Pad/Content/WoodCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="TextureRect" parent="Pad/Content/WoodCard/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("4_wood")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WoodSummary" type="Label" parent="Pad/Content/WoodCard/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Madera"
+
+[node name="GoldCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Pad/Content/GoldCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="TextureRect" parent="Pad/Content/GoldCard/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("5_gold")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GoldSummary" type="Label" parent="Pad/Content/GoldCard/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Oro"
+
+[node name="RoutesCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/RoutesCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RoutesHeader" type="Label" parent="Pad/Content/RoutesCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "RUTAS COMERCIALES DEL CLAN (ESPEJO)"
+
+[node name="RoutesSummary" type="Label" parent="Pad/Content/RoutesCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Resumen de rutas"
+
+[node name="RoutesList" type="VBoxContainer" parent="Pad/Content/RoutesCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FleetCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/FleetCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FleetHeader" type="Label" parent="Pad/Content/FleetCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "FLOTA AUTOMÁTICA · CARRETAS Y BARCOS"
+
+[node name="FleetSummary" type="Label" parent="Pad/Content/FleetCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Resumen de flota"
+
+[node name="BuildRow" type="HFlowContainer" parent="Pad/Content/FleetCard/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 6
+
+[node name="BuildCartBtn" type="Button" parent="Pad/Content/FleetCard/VBox/BuildRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Construir Carreta"
+
+[node name="BuildShipBtn" type="Button" parent="Pad/Content/FleetCard/VBox/BuildRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Construir Barco"
+
+[node name="FleetList" type="VBoxContainer" parent="Pad/Content/FleetCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BuildingsHeader" type="Label" parent="Pad/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "BASE DEL CLAN Y MUELLES"
+
+[node name="BuildingsBox" type="VBoxContainer" parent="Pad/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="GovernanceCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/GovernanceCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="GovHeader" type="Label" parent="Pad/Content/GovernanceCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "GOBERNANZA, CONSENSO Y TEMPORADA"
+
+[node name="MemberRow" type="HBoxContainer" parent="Pad/Content/GovernanceCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Lbl" type="Label" parent="Pad/Content/GovernanceCard/VBox/MemberRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Rol activo:"
+
+[node name="MemberOption" type="OptionButton" parent="Pad/Content/GovernanceCard/VBox/MemberRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="GovHintLabel" type="Label" parent="Pad/Content/GovernanceCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "Permisos de rol y propuestas del clan."
+
+[node name="ProposalsList" type="VBoxContainer" parent="Pad/Content/GovernanceCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="OnboardClanBtn" type="Button" parent="Pad/Content/GovernanceCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Simular llegada de Clan Fronterizo"

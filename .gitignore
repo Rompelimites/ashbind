@@ -1,0 +1,48 @@
+# Godot 4+ caches y compilación
+.godot/
+/android/
+builds/
+export/
+*.translation
+
+# Paquetes y binarios generados
+*.exe
+*.pck
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.AppImage
+*.zip
+
+# Archivos temporales, scratch, pruebas locales y volcados
+scratch/
+*.tmp
+*.log
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+verify_*.gd
+capture_*.gd
+audit_*.gd
+measure_*.gd
+*.save
+nexus_of_ash_save*.json
+ashbind_save*.json
+
+# Credenciales / claves de firma / entorno local
+*.keystore
+*.jks
+.env
+.env.*
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc

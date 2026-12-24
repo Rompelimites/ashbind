@@ -1,0 +1,426 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scenes/main.gd" id="1_main"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_nexus.svg" id="2_logo"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_mana.svg" id="3_mana"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_essence.svg" id="4_essence"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_bond.svg" id="5_bond"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_food.svg" id="6_food"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_stone.svg" id="7_stone"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_wood.svg" id="8_wood"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_gold.svg" id="9_gold"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0862745, 0.0745098, 0.0666667, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="ShellFrame" type="VBoxContainer" parent="OuterMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="TopHUD" type="PanelContainer" parent="OuterMargin/ShellFrame"]
+layout_mode = 2
+
+[node name="HudVBox" type="VBoxContainer" parent="OuterMargin/ShellFrame/TopHUD"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TopRow" type="BoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BrandRow" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Logo" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/BrandRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("2_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ClassEmblem" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/BrandRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SeasonLabel" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/BrandRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 17
+autowrap_mode = 3
+text = "ASHBIND · T1 · CICLO 1/30"
+
+[node name="ControlsRow" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 6
+
+[node name="UiScaleBtn" type="Button" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(92, 38)
+layout_mode = 2
+text = "Texto: Auto"
+
+[node name="ExpandedMapBtn" type="Button" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/ControlsRow"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(102, 38)
+layout_mode = 2
+text = "Mapa Amplio"
+
+[node name="FullscreenBtn" type="Button" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(82, 38)
+layout_mode = 2
+text = "Pantalla"
+
+[node name="LayoutModeBtn" type="Button" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 38)
+layout_mode = 2
+text = "Vista: Auto"
+
+[node name="ResetBtn" type="Button" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(78, 38)
+layout_mode = 2
+text = "Reiniciar"
+
+[node name="AdvanceCycleBtn" type="Button" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/TopRow/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(138, 38)
+layout_mode = 2
+text = "Avanzar Ciclo »"
+
+[node name="ResourcesRow" type="HFlowContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 5
+
+[node name="ApPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/ApPill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="ApLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/ApPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Turnos 3/3"
+
+[node name="ManaPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/ManaPill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/ManaPill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("3_mana")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ManaLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/ManaPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Maná 75/100"
+
+[node name="EssencePill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/EssencePill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/EssencePill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("4_essence")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="EssenceLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/EssencePill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Esencia 30"
+
+[node name="BondPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/BondPill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/BondPill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("5_bond")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BondLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/BondPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Vínculo 4/8"
+
+[node name="FoodPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/FoodPill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/FoodPill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("6_food")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FoodLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/FoodPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Alim 42 (4/8)"
+
+[node name="StonePill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/StonePill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/StonePill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("7_stone")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StoneLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/StonePill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Piedra 34"
+
+[node name="WoodPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/WoodPill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/WoodPill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("8_wood")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WoodLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/WoodPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Madera 38"
+
+[node name="GoldPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/GoldPill"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Icon" type="TextureRect" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/GoldPill/Row"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("9_gold")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GoldLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/GoldPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Oro 25"
+
+[node name="SyncPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="SyncLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/SyncPill"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Local Sim · Rev.1 · OK"
+
+[node name="EraPill" type="PanelContainer" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="EraLbl" type="Label" parent="OuterMargin/ShellFrame/TopHUD/HudVBox/ResourcesRow/EraPill"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Era: Ninguna"
+
+[node name="NoticePanel" type="PanelContainer" parent="OuterMargin/ShellFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="NoticeLabel" type="Label" parent="OuterMargin/ShellFrame/NoticePanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Bienvenido a Zora. Prepara tus líneas de invocación, elige una región adyacente y avanza el ciclo."
+
+[node name="PcNavBar" type="HBoxContainer" parent="OuterMargin/ShellFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PcNavMapBtn" type="Button" parent="OuterMargin/ShellFrame/PcNavBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 34)
+layout_mode = 2
+text = "Mapa de Zora"
+
+[node name="PcNavInvBtn" type="Button" parent="OuterMargin/ShellFrame/PcNavBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 34)
+layout_mode = 2
+text = "Invocador y Tropas"
+
+[node name="PcNavClanBtn" type="Button" parent="OuterMargin/ShellFrame/PcNavBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 34)
+layout_mode = 2
+text = "Clan y Comercio"
+
+[node name="PcNavRepBtn" type="Button" parent="OuterMargin/ShellFrame/PcNavBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(110, 34)
+layout_mode = 2
+text = "Reportes y Foro"
+
+[node name="PCWorkspace" type="HBoxContainer" parent="OuterMargin/ShellFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="PCLeftSlot" type="VBoxContainer" parent="OuterMargin/ShellFrame/PCWorkspace"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.18
+
+[node name="PCTabs" type="TabContainer" parent="OuterMargin/ShellFrame/PCWorkspace"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.0
+
+[node name="MobileSlot" type="VBoxContainer" parent="OuterMargin/ShellFrame"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MobileMapScroll" type="ScrollContainer" parent="OuterMargin/ShellFrame/MobileSlot"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="MobileNavBar" type="PanelContainer" parent="OuterMargin/ShellFrame"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="NavRow" type="HBoxContainer" parent="OuterMargin/ShellFrame/MobileNavBar"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="NavMapBtn" type="Button" parent="OuterMargin/ShellFrame/MobileNavBar/NavRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mapa"
+
+[node name="NavInvocatorBtn" type="Button" parent="OuterMargin/ShellFrame/MobileNavBar/NavRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Invocador"
+
+[node name="NavClanBtn" type="Button" parent="OuterMargin/ShellFrame/MobileNavBar/NavRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clan"
+
+[node name="NavReportsBtn" type="Button" parent="OuterMargin/ShellFrame/MobileNavBar/NavRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Reportes"

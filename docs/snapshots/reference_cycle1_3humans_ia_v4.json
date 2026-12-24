@@ -1,0 +1,4510 @@
+{
+	"version": 4,
+	"meta": {
+		"season_id": "S1-MUNDUS-CINERUM",
+		"world_id": "mundus_cinerum_01",
+		"clan_id": "clan_circulo_ceniza",
+		"player_id": "human_1",
+		"revision": 1,
+		"last_synced_revision": 1,
+		"cycle": 1,
+		"last_sync_cycle": 1,
+		"turn_phase": "action_window",
+		"sync_status": "synced",
+		"pending_actions_count": 0,
+		"draft_threads_count": 0,
+		"reconciled_conflicts_count": 0
+	},
+	"season": 1,
+	"cycle": 1,
+	"environment": {
+		"weather": "cloudy",
+		"time_of_day": "day",
+		"lunar_state": "day"
+	},
+	"lunar_clock": {
+		"astro_seed": 202607,
+		"tick_count": 0,
+		"moon_phases": {
+			"cineris": 1,
+			"velo": 3,
+			"ceniza_roja": 0
+		},
+		"phase_state": "day",
+		"eclipse_active": false,
+		"eclipse_cycles_remaining": 0,
+		"eclipse_cooldown": 1,
+		"eclipse_count": 0,
+		"host_override_state": ""
+	},
+	"selected_region_id": "bastion_ceniza",
+	"invocator_origin_region_id": "isla_santuario",
+	"invocator": {
+		"invocator_name": "Invocador Host",
+		"profile_id": "ash_necromancer",
+		"mana": 75,
+		"max_mana": 100,
+		"essence": 30,
+		"bond": 4,
+		"max_bond": 8,
+		"action_points": 3,
+		"max_action_points": 3,
+		"secondary_affinity": "ash",
+		"attack_round_order": [
+			"front",
+			"ranged",
+			"flank"
+		],
+		"round_troop_plan": [
+			"osario_de_hueso",
+			"espirales_de_umbria",
+			"espectros_de_paso",
+			"senor_del_sudario"
+		],
+		"summons": [
+			{
+				"uid": 1,
+				"archetype_id": "base",
+				"line": "front",
+				"hp_ratio": 1.0
+			},
+			{
+				"uid": 2,
+				"archetype_id": "base",
+				"line": "front",
+				"hp_ratio": 1.0
+			},
+			{
+				"uid": 3,
+				"archetype_id": "ranged",
+				"line": "ranged",
+				"hp_ratio": 1.0
+			},
+			{
+				"uid": 4,
+				"archetype_id": "flank",
+				"line": "flank",
+				"hp_ratio": 1.0
+			}
+		],
+		"next_uid": 5
+	},
+	"incursions": {
+		"active_incursion": {},
+		"active_relics": [],
+		"completed_count": 0
+	},
+	"rituals": {
+		"active_rituals": {},
+		"cooldowns": {}
+	},
+	"map": {
+		"regions": [
+			{
+				"id": "isla_santuario",
+				"name": "Isla Santuario",
+				"macro_zone": "marismas_golfo",
+				"biome": "coast",
+				"terrain": "Isla de los Invocadores",
+				"terrain_def_bonus": 0.5,
+				"pos": [
+					0.119999997317791,
+					0.560000002384186
+				],
+				"neighbors": [
+					"cabo_ceniza",
+					"bastion_ceniza"
+				],
+				"owner": "neutral",
+				"clan_id": "sanctuary",
+				"is_port": true,
+				"is_sanctuary": true,
+				"conquerable": false,
+				"is_sea": false,
+				"fortification": 4,
+				"yields": {
+					"food": 4,
+					"stone": 4,
+					"wood": 6,
+					"gold": 2,
+					"essence": 4,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1
+			},
+			{
+				"id": "cabo_ceniza",
+				"name": "Cabo de Ceniza",
+				"macro_zone": "marismas_golfo",
+				"biome": "coast",
+				"terrain": "Puerto Costero Norte",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.300000011920929,
+					0.400000005960464
+				],
+				"neighbors": [
+					"molinos_bruma",
+					"valles_trigo",
+					"aldea_brezo",
+					"espesura_oscura"
+				],
+				"owner": "neutral",
+				"is_port": true,
+				"yields": {
+					"food": 12,
+					"stone": 4,
+					"wood": 14,
+					"gold": 4,
+					"essence": 4,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_cabo_norte",
+				"macro_region_name": "Cabo y Valles del Trigo",
+				"full_control": false,
+				"macro_dominant_clan_id": "pacto_trigo",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto del Cabo",
+						"region_id": "cabo_ceniza",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Heras del Trigo",
+						"region_id": "valles_trigo",
+						"owner": "pacto_trigo",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "espesura_oscura",
+				"name": "Espesura Oscura",
+				"macro_zone": "bosques_tinta",
+				"biome": "forest",
+				"terrain": "Bosque Costero Oeste",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.349999994039536,
+					0.479999989271164
+				],
+				"neighbors": [
+					"cabo_ceniza",
+					"aldea_brezo",
+					"campos_pavesa",
+					"bastion_ceniza"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 12,
+					"stone": 4,
+					"wood": 16,
+					"essence": 5,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 2,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 2,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_bosques_tinta",
+				"macro_region_name": "Bosques de Tinta",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Espesura Costera",
+						"region_id": "bosque_tinta",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Claro del Carbón",
+						"region_id": "bosque_tinta",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Bosque Profundo",
+						"region_id": "espesura_oscura",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "bastion_ceniza",
+				"name": "Bastión de Ceniza",
+				"macro_zone": "marismas_golfo",
+				"biome": "coast",
+				"terrain": "Ciudadela Portuaria",
+				"terrain_def_bonus": 0.15,
+				"pos": [
+					0.300000011920929,
+					0.610000014305115
+				],
+				"neighbors": [
+					"espesura_oscura",
+					"campos_pavesa",
+					"bosque_tinta",
+					"ensenada_gris"
+				],
+				"owner": "player",
+				"is_port": true,
+				"fortification": 2,
+				"yields": {
+					"food": 14,
+					"stone": 10,
+					"wood": 12,
+					"gold": 4,
+					"essence": 4,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "clan_circulo_ceniza",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_bastion_ceniza",
+				"macro_region_name": "Bastión de Ceniza",
+				"full_control": true,
+				"macro_dominant_clan_id": "clan_circulo_ceniza",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Ciudadela de Ceniza",
+						"region_id": "bastion_ceniza",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Muelles de Tinta",
+						"region_id": "bastion_ceniza",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "ensenada_gris",
+				"name": "Ensenada Gris",
+				"macro_zone": "marismas_golfo",
+				"biome": "coast",
+				"terrain": "Puerto del Estuario",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.319999992847443,
+					0.740000009536743
+				],
+				"neighbors": [
+					"bastion_ceniza",
+					"bosque_tinta",
+					"marismas_lamento"
+				],
+				"owner": "neutral",
+				"is_port": true,
+				"yields": {
+					"food": 12,
+					"stone": 4,
+					"wood": 12,
+					"gold": 4,
+					"essence": 4,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_marismas_golfo",
+				"macro_region_name": "Marismas del Lamento",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Ensenada Gris",
+						"region_id": "ensenada_gris",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Ciénaga Oscura",
+						"region_id": "marismas_lamento",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Estuario Sur",
+						"region_id": "marismas_lamento",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "valles_trigo",
+				"name": "Valles del Trigo",
+				"macro_zone": "cuenca_ceniza",
+				"biome": "plains",
+				"terrain": "Praderas del Trigo Aliadas",
+				"terrain_def_bonus": 0.06,
+				"pos": [
+					0.400000005960464,
+					0.340000003576279
+				],
+				"neighbors": [
+					"cabo_ceniza",
+					"aldea_brezo",
+					"molinos_bruma",
+					"campos_pavesa"
+				],
+				"owner": "ally",
+				"partner_clan_id": "pacto_trigo",
+				"original_partner_clan_id": "pacto_trigo",
+				"produces_trade_resource": "food",
+				"fortification": 1,
+				"yields": {
+					"food": 18,
+					"stone": 6,
+					"wood": 6,
+					"gold": 4,
+					"essence": 3,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"clan_id": "pacto_trigo",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_cabo_norte",
+				"macro_region_name": "Cabo y Valles del Trigo",
+				"full_control": false,
+				"macro_dominant_clan_id": "pacto_trigo",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto del Cabo",
+						"region_id": "cabo_ceniza",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Heras del Trigo",
+						"region_id": "valles_trigo",
+						"owner": "pacto_trigo",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "aldea_brezo",
+				"name": "Aldea del Brezo",
+				"macro_zone": "bosques_tinta",
+				"biome": "forest",
+				"terrain": "Aserradero Aliado",
+				"terrain_def_bonus": 0.08,
+				"pos": [
+					0.430000007152557,
+					0.419999986886978
+				],
+				"neighbors": [
+					"cabo_ceniza",
+					"espesura_oscura",
+					"valles_trigo",
+					"campos_pavesa",
+					"valle_brumas"
+				],
+				"owner": "ally",
+				"partner_clan_id": "pacto_trigo",
+				"original_partner_clan_id": "pacto_trigo",
+				"produces_trade_resource": "wood",
+				"fortification": 1,
+				"yields": {
+					"food": 10,
+					"stone": 4,
+					"wood": 18,
+					"essence": 3,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"clan_id": "pacto_trigo",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_graneros_brezo",
+				"macro_region_name": "Tierras del Brezo",
+				"full_control": true,
+				"macro_dominant_clan_id": "pacto_trigo",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Aserradero del Brezo",
+						"region_id": "aldea_brezo",
+						"owner": "pacto_trigo",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Vega de Molinos",
+						"region_id": "molinos_bruma",
+						"owner": "pacto_trigo",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Pinar de Escarcha",
+						"region_id": "molinos_bruma",
+						"owner": "pacto_trigo",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "campos_pavesa",
+				"name": "Campos de Pavesa",
+				"macro_zone": "cuenca_ceniza",
+				"biome": "plains",
+				"terrain": "Llanura Fértil Abierta",
+				"terrain_def_bonus": 0.04,
+				"pos": [
+					0.389999985694885,
+					0.560000002384186
+				],
+				"neighbors": [
+					"espesura_oscura",
+					"bastion_ceniza",
+					"valles_trigo",
+					"aldea_brezo",
+					"bosque_tinta",
+					"valle_brumas",
+					"cuenca_olvido"
+				],
+				"owner": "player",
+				"fortification": 1,
+				"yields": {
+					"food": 18,
+					"stone": 4,
+					"wood": 8,
+					"gold": 4,
+					"essence": 3,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "clan_circulo_ceniza",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_llanuras_pavesa",
+				"macro_region_name": "Llanuras de Pavesa",
+				"full_control": true,
+				"macro_dominant_clan_id": "clan_circulo_ceniza",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Campos Altos",
+						"region_id": "campos_pavesa",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Vega de Pavesa",
+						"region_id": "campos_pavesa",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Linde del Brezo",
+						"region_id": "campos_pavesa",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "bosque_tinta",
+				"name": "Bosque de Tinta",
+				"macro_zone": "bosques_tinta",
+				"biome": "forest",
+				"terrain": "Espesura Fluvial",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.409999996423721,
+					0.660000026226044
+				],
+				"neighbors": [
+					"bastion_ceniza",
+					"ensenada_gris",
+					"campos_pavesa",
+					"cuenca_olvido",
+					"marismas_lamento",
+					"puente_caravana"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 10,
+					"stone": 4,
+					"wood": 20,
+					"essence": 4,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 0,
+					"flank": 2,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 0,
+					"flank": 2,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_bosques_tinta",
+				"macro_region_name": "Bosques de Tinta",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Espesura Costera",
+						"region_id": "bosque_tinta",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Claro del Carbón",
+						"region_id": "bosque_tinta",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Bosque Profundo",
+						"region_id": "espesura_oscura",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "marismas_lamento",
+				"name": "Marismas del Lamento",
+				"macro_zone": "cienagas_bruma",
+				"biome": "marsh",
+				"terrain": "Pantano del Estuario Sur",
+				"terrain_def_bonus": 0.14,
+				"pos": [
+					0.400000005960464,
+					0.769999980926514
+				],
+				"neighbors": [
+					"ensenada_gris",
+					"bosque_tinta",
+					"caleta_bruma"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 14,
+					"stone": 4,
+					"wood": 8,
+					"essence": 12,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 2,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 2,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_marismas_golfo",
+				"macro_region_name": "Marismas del Lamento",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Ensenada Gris",
+						"region_id": "ensenada_gris",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Ciénaga Oscura",
+						"region_id": "marismas_lamento",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Estuario Sur",
+						"region_id": "marismas_lamento",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "molinos_bruma",
+				"name": "Molinos de Bruma",
+				"macro_zone": "estepa_tundra",
+				"biome": "tundra",
+				"terrain": "Tundra Occidental Aliada",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.409999996423721,
+					0.259999990463257
+				],
+				"neighbors": [
+					"cabo_ceniza",
+					"valles_trigo",
+					"valle_brumas",
+					"vado_norte",
+					"paso_huesos"
+				],
+				"owner": "ally",
+				"partner_clan_id": "pacto_trigo",
+				"original_partner_clan_id": "pacto_trigo",
+				"fortification": 1,
+				"yields": {
+					"food": 16,
+					"stone": 12,
+					"wood": 6,
+					"essence": 4,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"clan_id": "pacto_trigo",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_graneros_brezo",
+				"macro_region_name": "Tierras del Brezo",
+				"full_control": true,
+				"macro_dominant_clan_id": "pacto_trigo",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Aserradero del Brezo",
+						"region_id": "aldea_brezo",
+						"owner": "pacto_trigo",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Vega de Molinos",
+						"region_id": "molinos_bruma",
+						"owner": "pacto_trigo",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Pinar de Escarcha",
+						"region_id": "molinos_bruma",
+						"owner": "pacto_trigo",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "valle_brumas",
+				"name": "Valle de las Brumas",
+				"macro_zone": "cienagas_bruma",
+				"biome": "marsh",
+				"terrain": "Pantano de las Brumas",
+				"terrain_def_bonus": 0.14,
+				"pos": [
+					0.439999997615814,
+					0.490000009536743
+				],
+				"neighbors": [
+					"aldea_brezo",
+					"campos_pavesa",
+					"molinos_bruma",
+					"cuenca_olvido",
+					"vado_norte",
+					"paso_espectral"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 14,
+					"stone": 4,
+					"wood": 10,
+					"essence": 12,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_valles_bruma",
+				"macro_region_name": "Valles de las Brumas",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Valle Nebuloso",
+						"region_id": "valle_brumas",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Colinas de Ceniza",
+						"region_id": "valle_brumas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Cuenca Hundida",
+						"region_id": "cuenca_olvido",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Ribera del Olvido",
+						"region_id": "cuenca_olvido",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "cuenca_olvido",
+				"name": "Cuenca del Olvido",
+				"macro_zone": "cienagas_bruma",
+				"biome": "marsh",
+				"terrain": "Ciénaga del Cauce",
+				"terrain_def_bonus": 0.14,
+				"pos": [
+					0.449999988079071,
+					0.610000014305115
+				],
+				"neighbors": [
+					"campos_pavesa",
+					"bosque_tinta",
+					"valle_brumas",
+					"paso_espectral",
+					"puente_caravana"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 12,
+					"stone": 4,
+					"wood": 10,
+					"essence": 14,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_valles_bruma",
+				"macro_region_name": "Valles de las Brumas",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Valle Nebuloso",
+						"region_id": "valle_brumas",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Colinas de Ceniza",
+						"region_id": "valle_brumas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Cuenca Hundida",
+						"region_id": "cuenca_olvido",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Ribera del Olvido",
+						"region_id": "cuenca_olvido",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "caleta_bruma",
+				"name": "Caleta de Bruma",
+				"macro_zone": "paramos_caravana",
+				"biome": "desert",
+				"terrain": "Dunas de Cristal Oeste",
+				"terrain_def_bonus": 0.08,
+				"pos": [
+					0.479999989271164,
+					0.889999985694885
+				],
+				"neighbors": [
+					"marismas_lamento",
+					"puente_caravana",
+					"paramos_ceniza",
+					"oasis_cristal"
+				],
+				"owner": "neutral",
+				"is_port": false,
+				"yields": {
+					"food": 6,
+					"stone": 10,
+					"wood": 4,
+					"gold": 4,
+					"essence": 6,
+					"crystal": 7
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_dunas_suroeste",
+				"macro_region_name": "Dunas del Suroeste",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Dunas del Ocaso",
+						"region_id": "caleta_bruma",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Arenales del Sur",
+						"region_id": "caleta_bruma",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "vado_norte",
+				"name": "Vado del Norte",
+				"macro_zone": "estepa_tundra",
+				"biome": "tundra",
+				"terrain": "Paso de Tundra Norte",
+				"terrain_def_bonus": 0.12,
+				"pos": [
+					0.550000011920929,
+					0.270000010728836
+				],
+				"neighbors": [
+					"molinos_bruma",
+					"valle_brumas",
+					"cantera_basalto",
+					"bastion_hierro",
+					"paso_huesos",
+					"pico_ceniza"
+				],
+				"owner": "neutral",
+				"is_trade_chokepoint": true,
+				"yields": {
+					"food": 10,
+					"stone": 16,
+					"wood": 4,
+					"essence": 6,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_vados_basalto",
+				"macro_region_name": "Vados de Basalto",
+				"full_control": false,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Vado del Norte",
+						"region_id": "vado_norte",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Hoya Helada",
+						"region_id": "vado_norte",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Riscos de Basalto",
+						"region_id": "cantera_basalto",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Tajo de la Cantera",
+						"region_id": "cantera_basalto",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "cantera_basalto",
+				"name": "Cantera de Basalto",
+				"macro_zone": "falla_vacio",
+				"biome": "ash",
+				"terrain": "Anillo de Ceniza Noroeste",
+				"terrain_def_bonus": 0.16,
+				"pos": [
+					0.550000011920929,
+					0.379999995231628
+				],
+				"neighbors": [
+					"vado_norte",
+					"paso_espectral",
+					"bastion_hierro"
+				],
+				"owner": "rival",
+				"fortification": 1,
+				"yields": {
+					"food": 4,
+					"stone": 20,
+					"wood": 4,
+					"gold": 6,
+					"essence": 12,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 3,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 3,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_vados_basalto",
+				"macro_region_name": "Vados de Basalto",
+				"full_control": false,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Vado del Norte",
+						"region_id": "vado_norte",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Hoya Helada",
+						"region_id": "vado_norte",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Riscos de Basalto",
+						"region_id": "cantera_basalto",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Tajo de la Cantera",
+						"region_id": "cantera_basalto",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "paso_espectral",
+				"name": "Paso Espectral",
+				"macro_zone": "falla_vacio",
+				"biome": "ash",
+				"terrain": "Ladera de Ceniza Oeste",
+				"terrain_def_bonus": 0.14,
+				"pos": [
+					0.540000021457672,
+					0.509999990463257
+				],
+				"neighbors": [
+					"valle_brumas",
+					"cuenca_olvido",
+					"cantera_basalto",
+					"bastion_hierro",
+					"puente_osario",
+					"puente_caravana"
+				],
+				"owner": "rival",
+				"fortification": 1,
+				"yields": {
+					"food": 4,
+					"stone": 14,
+					"wood": 4,
+					"gold": 6,
+					"essence": 14,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 3,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 3,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_ruinas_falla",
+				"macro_region_name": "Ruinas de la Falla",
+				"full_control": false,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Paso Espectral",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Altar de Ceniza",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Santuario de la Falla",
+						"region_id": "santuario_falla",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Grieta Amatista",
+						"region_id": "grieta_amatista",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "puente_caravana",
+				"name": "Puente de Caravana",
+				"macro_zone": "cuenca_ceniza",
+				"biome": "plains",
+				"terrain": "Encrucijada de Caravanas",
+				"terrain_def_bonus": 0.06,
+				"pos": [
+					0.5,
+					0.720000028610229
+				],
+				"neighbors": [
+					"bosque_tinta",
+					"cuenca_olvido",
+					"caleta_bruma",
+					"paso_espectral",
+					"puente_osario",
+					"paramos_ceniza"
+				],
+				"owner": "neutral",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": true,
+				"contested": true,
+				"yields": {
+					"food": 14,
+					"stone": 8,
+					"wood": 8,
+					"gold": 6,
+					"essence": 5,
+					"crystal": 2
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"produces_trade_resource": "",
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_cruce_caravana",
+				"macro_region_name": "Cruce de Caravanas",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puente de Caravana",
+						"region_id": "puente_caravana",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Peaje Fluvial",
+						"region_id": "puente_caravana",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Puente del Osario",
+						"region_id": "puente_osario",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Paso del Mercader",
+						"region_id": "puente_osario",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "paso_huesos",
+				"name": "Paso de los Huesos",
+				"macro_zone": "cumbres_heladas",
+				"biome": "snow",
+				"altitude": 3,
+				"fixed_snow": true,
+				"terrain": "Cumbre Nevada Oeste",
+				"terrain_def_bonus": 0.18,
+				"pos": [
+					0.449999988079071,
+					0.140000000596046
+				],
+				"neighbors": [
+					"molinos_bruma",
+					"vado_norte",
+					"pico_ceniza"
+				],
+				"owner": "rival",
+				"fortification": 1,
+				"yields": {
+					"food": 4,
+					"stone": 14,
+					"wood": 4,
+					"essence": 14,
+					"crystal": 5
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"macro_region_id": "mr_picos_huesos",
+				"macro_region_name": "Picos del Norte · Paso de los Huesos",
+				"full_control": true,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Banquisa Oeste",
+						"region_id": "paso_huesos",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Desfiladero Helado",
+						"region_id": "paso_huesos",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Cresta de los Huesos",
+						"region_id": "paso_huesos",
+						"owner": "legion_hollin",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "bastion_hierro",
+				"name": "Bastión de Hierro",
+				"macro_zone": "caldera_volcan",
+				"biome": "volcano",
+				"terrain": "Caldera del Volcán",
+				"terrain_def_bonus": 0.22,
+				"thermal_hazard": true,
+				"is_rival_base": true,
+				"clan_base_id": "legion_hollin",
+				"pos": [
+					0.639999985694885,
+					0.419999986886978
+				],
+				"neighbors": [
+					"cantera_basalto",
+					"vado_norte",
+					"pico_ceniza",
+					"paso_espectral",
+					"ciudadela_hollin",
+					"puente_osario"
+				],
+				"owner": "rival",
+				"fortification": 2,
+				"yields": {
+					"food": 4,
+					"stone": 20,
+					"wood": 4,
+					"essence": 20,
+					"crystal": 4
+				},
+				"garrison": {
+					"front": 3,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 3,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 2,
+				"macro_region_id": "mr_sierra_hierro",
+				"macro_region_name": "Sierra de Hierro",
+				"full_control": true,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Torreón de Hierro",
+						"region_id": "bastion_hierro",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Ladera de Basalto",
+						"region_id": "bastion_hierro",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Ciudadela de Hollín",
+						"region_id": "ciudadela_hollin",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Fortín del Cráter",
+						"region_id": "ciudadela_hollin",
+						"owner": "legion_hollin",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "puente_osario",
+				"name": "Puente del Osario",
+				"macro_zone": "caldera_volcan",
+				"biome": "volcano",
+				"terrain": "Río de Magma",
+				"terrain_def_bonus": 0.14,
+				"thermal_hazard": true,
+				"pos": [
+					0.610000014305115,
+					0.560000002384186
+				],
+				"neighbors": [
+					"paso_espectral",
+					"puente_caravana",
+					"bastion_hierro",
+					"vado_ocre",
+					"paramos_ceniza"
+				],
+				"owner": "neutral",
+				"is_trade_chokepoint": true,
+				"contested": true,
+				"yields": {
+					"food": 4,
+					"stone": 16,
+					"wood": 4,
+					"essence": 18,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"produces_trade_resource": "",
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 2,
+				"macro_region_id": "mr_cruce_caravana",
+				"macro_region_name": "Cruce de Caravanas",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puente de Caravana",
+						"region_id": "puente_caravana",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Peaje Fluvial",
+						"region_id": "puente_caravana",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Puente del Osario",
+						"region_id": "puente_osario",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Paso del Mercader",
+						"region_id": "puente_osario",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "paramos_ceniza",
+				"name": "Páramos de Ceniza",
+				"macro_zone": "paramos_caravana",
+				"biome": "desert",
+				"terrain": "Desierto de Cristal",
+				"terrain_def_bonus": 0.06,
+				"pos": [
+					0.600000023841858,
+					0.759999990463257
+				],
+				"neighbors": [
+					"puente_caravana",
+					"puente_osario",
+					"vado_ocre",
+					"caleta_bruma",
+					"oasis_cristal",
+					"bahia_salina"
+				],
+				"owner": "neutral",
+				"is_port": false,
+				"yields": {
+					"food": 6,
+					"stone": 14,
+					"wood": 4,
+					"gold": 4,
+					"essence": 8,
+					"crystal": 8
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_paramos_ocre",
+				"macro_region_name": "Páramos de Ceniza",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Erg de Ceniza",
+						"region_id": "paramos_ceniza",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Páramos de Ceniza",
+						"region_id": "paramos_ceniza",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Valle de Cuarzo",
+						"region_id": "paramos_ceniza",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "santuario_falla",
+				"name": "Santuario de la Falla",
+				"macro_zone": "sierra_agonia",
+				"biome": "mountain",
+				"terrain": "Sierra Alta del Santuario",
+				"terrain_def_bonus": 0.18,
+				"pos": [
+					0.779999971389771,
+					0.340000003576279
+				],
+				"neighbors": [
+					"pico_ceniza",
+					"ciudadela_hollin",
+					"grieta_amatista",
+					"montes_dolor"
+				],
+				"owner": "rival",
+				"fortification": 1,
+				"yields": {
+					"food": 4,
+					"stone": 18,
+					"wood": 4,
+					"essence": 12,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 3,
+					"flank": 2,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 3,
+					"flank": 2,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 2,
+				"macro_region_id": "mr_ruinas_falla",
+				"macro_region_name": "Ruinas de la Falla",
+				"full_control": false,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Paso Espectral",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Altar de Ceniza",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Santuario de la Falla",
+						"region_id": "santuario_falla",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Grieta Amatista",
+						"region_id": "grieta_amatista",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "ciudadela_hollin",
+				"name": "Ciudadela de Hollín",
+				"macro_zone": "caldera_volcan",
+				"biome": "volcano",
+				"terrain": "Fisura de Magma y Hollín",
+				"terrain_def_bonus": 0.22,
+				"thermal_hazard": true,
+				"pos": [
+					0.720000028610229,
+					0.400000005960464
+				],
+				"neighbors": [
+					"bastion_hierro",
+					"pico_ceniza",
+					"santuario_falla",
+					"vado_ocre",
+					"minas_ocre"
+				],
+				"owner": "rival",
+				"fortification": 2,
+				"yields": {
+					"food": 6,
+					"stone": 18,
+					"wood": 4,
+					"essence": 22,
+					"crystal": 4
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 2,
+					"legendary": 1
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 2,
+					"legendary": 1
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 2,
+				"macro_region_id": "mr_sierra_hierro",
+				"macro_region_name": "Sierra de Hierro",
+				"full_control": true,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Torreón de Hierro",
+						"region_id": "bastion_hierro",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Ladera de Basalto",
+						"region_id": "bastion_hierro",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Ciudadela de Hollín",
+						"region_id": "ciudadela_hollin",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Fortín del Cráter",
+						"region_id": "ciudadela_hollin",
+						"owner": "legion_hollin",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "vado_ocre",
+				"name": "Vado del Ocre",
+				"macro_zone": "falla_vacio",
+				"biome": "ash",
+				"terrain": "Anillo de Escoria y Ceniza",
+				"terrain_def_bonus": 0.12,
+				"pos": [
+					0.709999978542328,
+					0.540000021457672
+				],
+				"neighbors": [
+					"puente_osario",
+					"paramos_ceniza",
+					"bahia_salina",
+					"ciudadela_hollin",
+					"minas_ocre",
+					"forja_oscura"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 4,
+					"stone": 16,
+					"wood": 4,
+					"gold": 6,
+					"essence": 10,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_vado_minas_ocre",
+				"macro_region_name": "Vado y Minas del Ocre",
+				"full_control": false,
+				"macro_dominant_clan_id": "liga_bruma",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Vado del Ocre",
+						"region_id": "vado_ocre",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Cañón de Ceniza",
+						"region_id": "vado_ocre",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Minas de Ocre",
+						"region_id": "minas_ocre",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "bahia_salina",
+				"name": "Bahía Salina",
+				"macro_zone": "paramos_caravana",
+				"biome": "desert",
+				"terrain": "Mesetas de Cristal Este",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.790000021457672,
+					0.759999990463257
+				],
+				"neighbors": [
+					"vado_ocre",
+					"forja_oscura",
+					"puerto_salobre",
+					"paramos_ceniza",
+					"oasis_cristal"
+				],
+				"owner": "ally",
+				"partner_clan_id": "liga_bruma",
+				"original_partner_clan_id": "liga_bruma",
+				"is_port": false,
+				"produces_trade_resource": "food",
+				"fortification": 1,
+				"yields": {
+					"food": 14,
+					"stone": 10,
+					"wood": 4,
+					"gold": 4,
+					"essence": 6,
+					"crystal": 7
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"clan_id": "liga_bruma",
+				"is_trade_chokepoint": false,
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_bahia_salina",
+				"macro_region_name": "Mesetas de Bahía Salina",
+				"full_control": true,
+				"macro_dominant_clan_id": "liga_bruma",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Desfiladero de Dunas",
+						"region_id": "bahia_salina",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Bahía Salina",
+						"region_id": "bahia_salina",
+						"owner": "liga_bruma",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Meseta de Cristal",
+						"region_id": "bahia_salina",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "grieta_amatista",
+				"name": "Grieta Amatista",
+				"macro_zone": "estepa_tundra",
+				"biome": "tundra",
+				"terrain": "Tundra Rocosa Noreste",
+				"terrain_def_bonus": 0.14,
+				"pos": [
+					0.860000014305115,
+					0.310000002384186
+				],
+				"neighbors": [
+					"santuario_falla",
+					"montes_dolor"
+				],
+				"owner": "neutral",
+				"is_port": false,
+				"yields": {
+					"food": 8,
+					"stone": 14,
+					"wood": 4,
+					"essence": 12,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 2,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 2,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_ruinas_falla",
+				"macro_region_name": "Ruinas de la Falla",
+				"full_control": false,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Paso Espectral",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Altar de Ceniza",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Santuario de la Falla",
+						"region_id": "santuario_falla",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Grieta Amatista",
+						"region_id": "grieta_amatista",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "pico_ceniza",
+				"name": "Pico de Ceniza",
+				"macro_zone": "cumbres_heladas",
+				"biome": "snow",
+				"altitude": 3,
+				"fixed_snow": true,
+				"terrain": "Cumbre Helada Central",
+				"terrain_def_bonus": 0.18,
+				"pos": [
+					0.649999976158142,
+					0.159999996423721
+				],
+				"neighbors": [
+					"paso_huesos",
+					"vado_norte",
+					"bastion_hierro",
+					"ciudadela_hollin",
+					"santuario_falla",
+					"montes_dolor"
+				],
+				"owner": "rival",
+				"fortification": 1,
+				"yields": {
+					"food": 4,
+					"stone": 14,
+					"wood": 4,
+					"essence": 18,
+					"crystal": 5
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "legion_hollin",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"macro_region_id": "mr_pico_ceniza",
+				"macro_region_name": "Picos del Norte · Pico de Ceniza",
+				"full_control": true,
+				"macro_dominant_clan_id": "legion_hollin",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Cumbre de Ceniza",
+						"region_id": "pico_ceniza",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Arista Glacial",
+						"region_id": "pico_ceniza",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Collar de Nieve",
+						"region_id": "pico_ceniza",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "selva_zarzas",
+				"name": "Selva de Zarzas",
+				"macro_zone": "bosques_tinta",
+				"biome": "forest",
+				"terrain": "Bosque Costero Oriental",
+				"terrain_def_bonus": 0.14,
+				"pos": [
+					0.889999985694885,
+					0.540000021457672
+				],
+				"neighbors": [
+					"pico_ceniza",
+					"minas_ocre",
+					"montes_dolor"
+				],
+				"owner": "neutral",
+				"yields": {
+					"food": 10,
+					"stone": 4,
+					"wood": 20,
+					"essence": 8,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 3,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 1,
+					"flank": 3,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_costa_forjas",
+				"macro_region_name": "Golfo y Forjas del Este",
+				"full_control": false,
+				"macro_dominant_clan_id": "liga_bruma",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto Salobre",
+						"region_id": "puerto_salobre",
+						"owner": "liga_bruma",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Selva de Zarzas",
+						"region_id": "selva_zarzas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Forja Oscura",
+						"region_id": "forja_oscura",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "minas_ocre",
+				"name": "Minas de Ocre",
+				"macro_zone": "sierra_agonia",
+				"biome": "mountain",
+				"terrain": "Cantera Rocosa Aliada",
+				"terrain_def_bonus": 0.16,
+				"pos": [
+					0.810000002384186,
+					0.469999998807907
+				],
+				"neighbors": [
+					"ciudadela_hollin",
+					"vado_ocre",
+					"selva_zarzas",
+					"montes_dolor",
+					"puerto_salobre"
+				],
+				"owner": "ally",
+				"partner_clan_id": "liga_bruma",
+				"original_partner_clan_id": "liga_bruma",
+				"produces_trade_resource": "stone",
+				"fortification": 1,
+				"yields": {
+					"food": 4,
+					"stone": 22,
+					"wood": 4,
+					"essence": 6,
+					"crystal": 3
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 0,
+					"legendary": 0
+				},
+				"clan_id": "liga_bruma",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 2,
+				"macro_region_id": "mr_vado_minas_ocre",
+				"macro_region_name": "Vado y Minas del Ocre",
+				"full_control": false,
+				"macro_dominant_clan_id": "liga_bruma",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Vado del Ocre",
+						"region_id": "vado_ocre",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Cañón de Ceniza",
+						"region_id": "vado_ocre",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Minas de Ocre",
+						"region_id": "minas_ocre",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "montes_dolor",
+				"name": "Montes del Dolor",
+				"macro_zone": "cumbres_heladas",
+				"biome": "snow",
+				"altitude": 3,
+				"fixed_snow": true,
+				"terrain": "Picos Helados del Este",
+				"terrain_def_bonus": 0.2,
+				"pos": [
+					0.819999992847443,
+					0.200000002980232
+				],
+				"neighbors": [
+					"pico_ceniza",
+					"santuario_falla",
+					"grieta_amatista"
+				],
+				"owner": "rival",
+				"clan_id": "hermandad_sangre",
+				"fortification": 2,
+				"yields": {
+					"food": 4,
+					"stone": 16,
+					"wood": 4,
+					"essence": 14,
+					"crystal": 5
+				},
+				"garrison": {
+					"front": 3,
+					"ranged": 1,
+					"flank": 2,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 3,
+					"ranged": 1,
+					"flank": 2,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"is_port": false,
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"macro_region_id": "mr_montes_dolor",
+				"macro_region_name": "Picos del Norte · Montes del Dolor",
+				"full_control": true,
+				"macro_dominant_clan_id": "hermandad_sangre",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Cima del Dolor",
+						"region_id": "montes_dolor",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Acantilado de Escarcha",
+						"region_id": "montes_dolor",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "puerto_salobre",
+				"name": "Puerto Salobre",
+				"macro_zone": "marismas_golfo",
+				"biome": "coast",
+				"terrain": "Puerto Costero Oriental",
+				"terrain_def_bonus": 0.1,
+				"pos": [
+					0.870000004768372,
+					0.639999985694885
+				],
+				"neighbors": [
+					"bahia_salina",
+					"minas_ocre",
+					"forja_oscura"
+				],
+				"owner": "ally",
+				"partner_clan_id": "liga_bruma",
+				"original_partner_clan_id": "liga_bruma",
+				"is_port": true,
+				"produces_trade_resource": "wood",
+				"fortification": 1,
+				"yields": {
+					"food": 12,
+					"stone": 6,
+					"wood": 20,
+					"gold": 4,
+					"essence": 5,
+					"crystal": 1
+				},
+				"garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 1,
+					"ranged": 2,
+					"flank": 1,
+					"legendary": 0
+				},
+				"clan_id": "liga_bruma",
+				"is_trade_chokepoint": false,
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_costa_forjas",
+				"macro_region_name": "Golfo y Forjas del Este",
+				"full_control": false,
+				"macro_dominant_clan_id": "liga_bruma",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto Salobre",
+						"region_id": "puerto_salobre",
+						"owner": "liga_bruma",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Selva de Zarzas",
+						"region_id": "selva_zarzas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Forja Oscura",
+						"region_id": "forja_oscura",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "forja_oscura",
+				"name": "Forja Oscura",
+				"macro_zone": "sierra_agonia",
+				"biome": "mountain",
+				"terrain": "Escarpas Rocosas de Forja",
+				"terrain_def_bonus": 0.18,
+				"pos": [
+					0.790000021457672,
+					0.560000002384186
+				],
+				"neighbors": [
+					"minas_ocre",
+					"vado_ocre",
+					"bahia_salina",
+					"puerto_salobre"
+				],
+				"owner": "rival",
+				"clan_id": "hermandad_sangre",
+				"is_port": false,
+				"fortification": 2,
+				"yields": {
+					"food": 6,
+					"stone": 20,
+					"wood": 4,
+					"essence": 10,
+					"crystal": 4
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 2,
+					"legendary": 1
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 2,
+					"flank": 2,
+					"legendary": 1
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 2,
+				"macro_region_id": "mr_costa_forjas",
+				"macro_region_name": "Golfo y Forjas del Este",
+				"full_control": false,
+				"macro_dominant_clan_id": "liga_bruma",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto Salobre",
+						"region_id": "puerto_salobre",
+						"owner": "liga_bruma",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Selva de Zarzas",
+						"region_id": "selva_zarzas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Forja Oscura",
+						"region_id": "forja_oscura",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			},
+			{
+				"id": "oasis_cristal",
+				"name": "Oasis de Cristal",
+				"macro_zone": "paramos_caravana",
+				"biome": "desert",
+				"terrain": "Cuenca Sur de Cristal",
+				"terrain_def_bonus": 0.08,
+				"pos": [
+					0.689999997615814,
+					0.910000026226044
+				],
+				"neighbors": [
+					"caleta_bruma",
+					"paramos_ceniza",
+					"bahia_salina"
+				],
+				"owner": "neutral",
+				"is_port": false,
+				"yields": {
+					"food": 10,
+					"stone": 12,
+					"wood": 4,
+					"gold": 4,
+					"essence": 8,
+					"crystal": 8
+				},
+				"garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"max_garrison": {
+					"front": 2,
+					"ranged": 1,
+					"flank": 1,
+					"legendary": 0
+				},
+				"partner_clan_id": "",
+				"original_partner_clan_id": "",
+				"clan_id": "neutral",
+				"is_trade_chokepoint": false,
+				"produces_trade_resource": "",
+				"contested": false,
+				"under_attack": false,
+				"fortification": 0,
+				"truce_cycles": 0,
+				"intel_cycles": 0,
+				"siege_banners": {},
+				"fixed_snow": false,
+				"altitude": 1,
+				"macro_region_id": "mr_oasis_cristal",
+				"macro_region_name": "Oasis de Cristal",
+				"full_control": false,
+				"macro_dominant_clan_id": "neutral",
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Salar del Sur",
+						"region_id": "oasis_cristal",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Oasis de Cristal",
+						"region_id": "oasis_cristal",
+						"owner": "neutral",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Dunas Salinas",
+						"region_id": "oasis_cristal",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				}
+			}
+		],
+		"macro_regions": [
+			{
+				"id": "mr_bastion_ceniza",
+				"name": "Bastión de Ceniza",
+				"biome": "plains",
+				"region_ids": [
+					"bastion_ceniza"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Ciudadela de Ceniza",
+						"region_id": "bastion_ceniza",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Muelles de Tinta",
+						"region_id": "bastion_ceniza",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "clan_circulo_ceniza",
+				"full_control_bonus": {
+					"mana": 2,
+					"essence": 6,
+					"extra_resource": "stone",
+					"extra_amount": 1,
+					"defense_bonus": 0.15,
+					"prod_bonus": 0.05,
+					"label": "+2 Maná, +1 Piedra, +6 Esencia, +15% Def"
+				}
+			},
+			{
+				"id": "mr_llanuras_pavesa",
+				"name": "Llanuras de Pavesa",
+				"biome": "plains",
+				"region_ids": [
+					"campos_pavesa"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Campos Altos",
+						"region_id": "campos_pavesa",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Vega de Pavesa",
+						"region_id": "campos_pavesa",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Linde del Brezo",
+						"region_id": "campos_pavesa",
+						"owner": "clan_circulo_ceniza",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "clan_circulo_ceniza",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "wood",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Madera, +10 Esencia, +20% Def"
+				}
+			},
+			{
+				"id": "mr_bosques_tinta",
+				"name": "Bosques de Tinta",
+				"biome": "forest",
+				"region_ids": [
+					"bosque_tinta",
+					"espesura_oscura"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Espesura Costera",
+						"region_id": "bosque_tinta",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Claro del Carbón",
+						"region_id": "bosque_tinta",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Bosque Profundo",
+						"region_id": "espesura_oscura",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "wood",
+					"extra_amount": 2,
+					"defense_bonus": 0.25,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Madera, +10 Esencia, +25% Def"
+				}
+			},
+			{
+				"id": "mr_cabo_norte",
+				"name": "Cabo y Valles del Trigo",
+				"biome": "forest",
+				"region_ids": [
+					"cabo_ceniza",
+					"valles_trigo"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto del Cabo",
+						"region_id": "cabo_ceniza",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Heras del Trigo",
+						"region_id": "valles_trigo",
+						"owner": "pacto_trigo",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "pacto_trigo",
+				"full_control_bonus": {
+					"mana": 2,
+					"essence": 6,
+					"extra_resource": "wood",
+					"extra_amount": 1,
+					"defense_bonus": 0.15,
+					"prod_bonus": 0.05,
+					"label": "+2 Maná, +1 Madera, +6 Esencia, +15% Def"
+				}
+			},
+			{
+				"id": "mr_graneros_brezo",
+				"name": "Tierras del Brezo",
+				"biome": "forest",
+				"region_ids": [
+					"aldea_brezo",
+					"molinos_bruma"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Aserradero del Brezo",
+						"region_id": "aldea_brezo",
+						"owner": "pacto_trigo",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Vega de Molinos",
+						"region_id": "molinos_bruma",
+						"owner": "pacto_trigo",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Pinar de Escarcha",
+						"region_id": "molinos_bruma",
+						"owner": "pacto_trigo",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "pacto_trigo",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "wood",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Madera, +10 Esencia, +20% Def"
+				}
+			},
+			{
+				"id": "mr_marismas_golfo",
+				"name": "Marismas del Lamento",
+				"biome": "marsh",
+				"region_ids": [
+					"ensenada_gris",
+					"marismas_lamento"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Ensenada Gris",
+						"region_id": "ensenada_gris",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Ciénaga Oscura",
+						"region_id": "marismas_lamento",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Estuario Sur",
+						"region_id": "marismas_lamento",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "wood",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Madera, +10 Esencia, +20% Def"
+				}
+			},
+			{
+				"id": "mr_valles_bruma",
+				"name": "Valles de las Brumas",
+				"biome": "marsh",
+				"region_ids": [
+					"valle_brumas",
+					"cuenca_olvido"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Valle Nebuloso",
+						"region_id": "valle_brumas",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Colinas de Ceniza",
+						"region_id": "valle_brumas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Cuenca Hundida",
+						"region_id": "cuenca_olvido",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Ribera del Olvido",
+						"region_id": "cuenca_olvido",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 4,
+					"essence": 15,
+					"extra_resource": "wood",
+					"extra_amount": 3,
+					"defense_bonus": 0.25,
+					"prod_bonus": 0.15,
+					"label": "+4 Maná, +3 Madera, +15 Esencia, +25% Def, +15% Prod"
+				}
+			},
+			{
+				"id": "mr_cruce_caravana",
+				"name": "Cruce de Caravanas",
+				"biome": "plains",
+				"region_ids": [
+					"puente_caravana",
+					"puente_osario"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puente de Caravana",
+						"region_id": "puente_caravana",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Peaje Fluvial",
+						"region_id": "puente_caravana",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Puente del Osario",
+						"region_id": "puente_osario",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Paso del Mercader",
+						"region_id": "puente_osario",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 5,
+					"essence": 16,
+					"extra_resource": "wood",
+					"extra_amount": 3,
+					"defense_bonus": 0.25,
+					"prod_bonus": 0.15,
+					"label": "+5 Maná, +3 Madera, +16 Esencia, +25% Def, +15% Prod"
+				}
+			},
+			{
+				"id": "mr_vados_basalto",
+				"name": "Vados de Basalto",
+				"biome": "tundra",
+				"region_ids": [
+					"vado_norte",
+					"cantera_basalto"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Vado del Norte",
+						"region_id": "vado_norte",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Hoya Helada",
+						"region_id": "vado_norte",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Riscos de Basalto",
+						"region_id": "cantera_basalto",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Tajo de la Cantera",
+						"region_id": "cantera_basalto",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "legion_hollin",
+				"full_control_bonus": {
+					"mana": 4,
+					"essence": 15,
+					"extra_resource": "stone",
+					"extra_amount": 3,
+					"defense_bonus": 0.25,
+					"prod_bonus": 0.15,
+					"label": "+4 Maná, +3 Piedra, +15 Esencia, +25% Def"
+				}
+			},
+			{
+				"id": "mr_sierra_hierro",
+				"name": "Sierra de Hierro",
+				"biome": "volcano",
+				"region_ids": [
+					"bastion_hierro",
+					"ciudadela_hollin"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Torreón de Hierro",
+						"region_id": "bastion_hierro",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Ladera de Basalto",
+						"region_id": "bastion_hierro",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Ciudadela de Hollín",
+						"region_id": "ciudadela_hollin",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Fortín del Cráter",
+						"region_id": "ciudadela_hollin",
+						"owner": "legion_hollin",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "legion_hollin",
+				"full_control_bonus": {
+					"mana": 5,
+					"essence": 16,
+					"extra_resource": "stone",
+					"extra_amount": 3,
+					"defense_bonus": 0.3,
+					"prod_bonus": 0.15,
+					"label": "+5 Maná, +3 Piedra, +16 Esencia, +30% Def"
+				}
+			},
+			{
+				"id": "mr_ruinas_falla",
+				"name": "Ruinas de la Falla",
+				"biome": "ash",
+				"region_ids": [
+					"paso_espectral",
+					"santuario_falla",
+					"grieta_amatista"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Paso Espectral",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Altar de Ceniza",
+						"region_id": "paso_espectral",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Santuario de la Falla",
+						"region_id": "santuario_falla",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_d": {
+						"key": "subzone_d",
+						"name": "Grieta Amatista",
+						"region_id": "grieta_amatista",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "legion_hollin",
+				"full_control_bonus": {
+					"mana": 5,
+					"essence": 18,
+					"extra_resource": "stone",
+					"extra_amount": 3,
+					"defense_bonus": 0.3,
+					"prod_bonus": 0.15,
+					"label": "+5 Maná, +3 Piedra, +18 Esencia, +30% Def"
+				}
+			},
+			{
+				"id": "mr_vado_minas_ocre",
+				"name": "Vado y Minas del Ocre",
+				"biome": "ash",
+				"region_ids": [
+					"vado_ocre",
+					"minas_ocre"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Vado del Ocre",
+						"region_id": "vado_ocre",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Cañón de Ceniza",
+						"region_id": "vado_ocre",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Minas de Ocre",
+						"region_id": "minas_ocre",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "liga_bruma",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 12,
+					"extra_resource": "stone",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Piedra, +12 Esencia, +20% Def"
+				}
+			},
+			{
+				"id": "mr_picos_huesos",
+				"name": "Picos del Norte · Paso de los Huesos",
+				"biome": "snow",
+				"region_ids": [
+					"paso_huesos"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Banquisa Oeste",
+						"region_id": "paso_huesos",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Desfiladero Helado",
+						"region_id": "paso_huesos",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Cresta de los Huesos",
+						"region_id": "paso_huesos",
+						"owner": "legion_hollin",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "legion_hollin",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "stone",
+					"extra_amount": 2,
+					"defense_bonus": 0.25,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Piedra, +10 Esencia, +25% Def"
+				}
+			},
+			{
+				"id": "mr_pico_ceniza",
+				"name": "Picos del Norte · Pico de Ceniza",
+				"biome": "snow",
+				"region_ids": [
+					"pico_ceniza"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Cumbre de Ceniza",
+						"region_id": "pico_ceniza",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Arista Glacial",
+						"region_id": "pico_ceniza",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Collar de Nieve",
+						"region_id": "pico_ceniza",
+						"owner": "legion_hollin",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "legion_hollin",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "stone",
+					"extra_amount": 2,
+					"defense_bonus": 0.25,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Piedra, +10 Esencia, +25% Def"
+				}
+			},
+			{
+				"id": "mr_montes_dolor",
+				"name": "Picos del Norte · Montes del Dolor",
+				"biome": "snow",
+				"region_ids": [
+					"montes_dolor"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Cima del Dolor",
+						"region_id": "montes_dolor",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Acantilado de Escarcha",
+						"region_id": "montes_dolor",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "hermandad_sangre",
+				"full_control_bonus": {
+					"mana": 2,
+					"essence": 6,
+					"extra_resource": "stone",
+					"extra_amount": 1,
+					"defense_bonus": 0.15,
+					"prod_bonus": 0.05,
+					"label": "+2 Maná, +1 Piedra, +6 Esencia, +15% Def"
+				}
+			},
+			{
+				"id": "mr_costa_forjas",
+				"name": "Golfo y Forjas del Este",
+				"biome": "coast",
+				"region_ids": [
+					"puerto_salobre",
+					"selva_zarzas",
+					"forja_oscura"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Puerto Salobre",
+						"region_id": "puerto_salobre",
+						"owner": "liga_bruma",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Selva de Zarzas",
+						"region_id": "selva_zarzas",
+						"owner": "neutral",
+						"base_resource": "wood",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Forja Oscura",
+						"region_id": "forja_oscura",
+						"owner": "hermandad_sangre",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "liga_bruma",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 10,
+					"extra_resource": "wood",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Madera, +10 Esencia, +20% Def"
+				}
+			},
+			{
+				"id": "mr_dunas_suroeste",
+				"name": "Dunas del Suroeste",
+				"biome": "desert",
+				"region_ids": [
+					"caleta_bruma"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Dunas del Ocaso",
+						"region_id": "caleta_bruma",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Arenales del Sur",
+						"region_id": "caleta_bruma",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 2,
+					"essence": 8,
+					"extra_resource": "stone",
+					"extra_amount": 2,
+					"defense_bonus": 0.15,
+					"prod_bonus": 0.1,
+					"label": "+2 Maná, +2 Piedra, +8 Esencia, +15% Def"
+				}
+			},
+			{
+				"id": "mr_paramos_ocre",
+				"name": "Páramos de Ceniza",
+				"biome": "desert",
+				"region_ids": [
+					"paramos_ceniza"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Erg de Ceniza",
+						"region_id": "paramos_ceniza",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Páramos de Ceniza",
+						"region_id": "paramos_ceniza",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Valle de Cuarzo",
+						"region_id": "paramos_ceniza",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 12,
+					"extra_resource": "stone",
+					"extra_amount": 3,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.15,
+					"label": "+3 Maná, +3 Piedra, +12 Esencia, +20% Def, +15% Prod"
+				}
+			},
+			{
+				"id": "mr_oasis_cristal",
+				"name": "Oasis de Cristal",
+				"biome": "desert",
+				"region_ids": [
+					"oasis_cristal"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Salar del Sur",
+						"region_id": "oasis_cristal",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Oasis de Cristal",
+						"region_id": "oasis_cristal",
+						"owner": "neutral",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Dunas Salinas",
+						"region_id": "oasis_cristal",
+						"owner": "neutral",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": false,
+				"dominant_clan_id": "neutral",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 12,
+					"extra_resource": "stone",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Piedra, +12 Esencia, +20% Def"
+				}
+			},
+			{
+				"id": "mr_bahia_salina",
+				"name": "Mesetas de Bahía Salina",
+				"biome": "desert",
+				"region_ids": [
+					"bahia_salina"
+				],
+				"subzones": {
+					"subzone_a": {
+						"key": "subzone_a",
+						"name": "Desfiladero de Dunas",
+						"region_id": "bahia_salina",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_b": {
+						"key": "subzone_b",
+						"name": "Bahía Salina",
+						"region_id": "bahia_salina",
+						"owner": "liga_bruma",
+						"base_resource": "food",
+						"amount": 1,
+						"siege_banners": {}
+					},
+					"subzone_c": {
+						"key": "subzone_c",
+						"name": "Meseta de Cristal",
+						"region_id": "bahia_salina",
+						"owner": "liga_bruma",
+						"base_resource": "stone",
+						"amount": 1,
+						"siege_banners": {}
+					}
+				},
+				"full_control": true,
+				"dominant_clan_id": "liga_bruma",
+				"full_control_bonus": {
+					"mana": 3,
+					"essence": 12,
+					"extra_resource": "stone",
+					"extra_amount": 2,
+					"defense_bonus": 0.2,
+					"prod_bonus": 0.1,
+					"label": "+3 Maná, +2 Piedra, +12 Esencia, +20% Def"
+				}
+			}
+		],
+		"custom_clans": {},
+		"in_transit_reinforcements": [],
+		"frontier_truces": {},
+		"discovered_regions_by_clan": {
+			"clan_circulo_ceniza": [
+				"isla_santuario",
+				"bastion_ceniza",
+				"espesura_oscura",
+				"campos_pavesa",
+				"bosque_tinta",
+				"ensenada_gris"
+			]
+		},
+		"anchored_regions": {},
+		"next_reinforcement_id": 1
+	},
+	"pending_reinforcements": [],
+	"troop_movements": {
+		"active_marches": [],
+		"completed_march_ids": [],
+		"march_time_scale": 1.0,
+		"next_march_seq": 1
+	},
+	"production_queue": {
+		"queue_jobs": [],
+		"completed_job_ids": [],
+		"queue_time_scale": 1.0,
+		"next_job_seq": 1
+	},
+	"era_events": {
+		"active_event": {},
+		"rotation_index": 0,
+		"triggered_history": []
+	},
+	"clan": {
+		"clan_name": "Círculo de Ceniza",
+		"clan_tag": "CC",
+		"clan_banner_id": "banner_nexus",
+		"banner_config": {
+			"banner_shape": "shield",
+			"banner_symbol": "banner_nexus",
+			"primary_color": "#234C52",
+			"secondary_color": "#C99A3B"
+		},
+		"clan_founded": false,
+		"food": 42,
+		"stone": 34,
+		"wood": 38,
+		"gold": 25,
+		"crystal": 18,
+		"landing_ships": 0,
+		"base_region_id": "bastion_ceniza",
+		"base_level": 1,
+		"base_status": "active",
+		"base_integrity": 100,
+		"base_max_integrity": 100,
+		"base_siege_stage": 0,
+		"settlement_cycles_remaining": 0,
+		"times_refounded": 0,
+		"summon_relays": {},
+		"buildings": {
+			"granary": 1,
+			"bastion": 1,
+			"caravan": 1,
+			"dock": 1
+		}
+	},
+	"governance": {
+		"members": {
+			"inv_kaelen": {
+				"id": "inv_kaelen",
+				"name": "Kaelen, Tejedor de Ceniza",
+				"role": "leader"
+			},
+			"inv_lyra": {
+				"id": "inv_lyra",
+				"name": "Lyra, Vigía del Basalto",
+				"role": "officer"
+			},
+			"inv_doran": {
+				"id": "inv_doran",
+				"name": "Doran, Arriero de Brezo",
+				"role": "member"
+			}
+		},
+		"active_player_id": "inv_kaelen",
+		"strict_consensus": false,
+		"proposals": [],
+		"next_proposal_num": 1
+	},
+	"trade": {
+		"partner_clans": {
+			"pacto_trigo": {
+				"id": "pacto_trigo",
+				"name": "Pacto del Trigo",
+				"reserve": {
+					"food": 120,
+					"stone": 45,
+					"wood": 40,
+					"gold": 60
+				},
+				"mirrored_sent": {
+					"food": 0,
+					"stone": 0,
+					"wood": 0,
+					"gold": 0
+				}
+			},
+			"liga_bruma": {
+				"id": "liga_bruma",
+				"name": "Liga de Bruma",
+				"reserve": {
+					"food": 75,
+					"stone": 140,
+					"wood": 115,
+					"gold": 95
+				},
+				"mirrored_sent": {
+					"food": 0,
+					"stone": 0,
+					"wood": 0,
+					"gold": 0
+				}
+			}
+		},
+		"routes": [
+			{
+				"id": "route_salobre_mar",
+				"name": "Travesía de Bruma (Marítima)",
+				"partner_clan_id": "liga_bruma",
+				"producer_region_id": "puerto_salobre",
+				"player_hub_id": "bastion_ceniza",
+				"mode": "sea",
+				"resource": "wood",
+				"base_amount": 9,
+				"base_gold": 10,
+				"sea_exposure_regions": [
+					"bosque_tinta",
+					"puente_caravana"
+				],
+				"enabled": true,
+				"last_producer_active": true
+			},
+			{
+				"id": "route_ocre_larga",
+				"name": "Ruta del Ocre (Larga Terrestre)",
+				"partner_clan_id": "liga_bruma",
+				"producer_region_id": "minas_ocre",
+				"player_hub_id": "bastion_ceniza",
+				"mode": "land",
+				"resource": "stone",
+				"base_amount": 9,
+				"base_gold": 8,
+				"sea_exposure_regions": [],
+				"enabled": true,
+				"last_producer_active": true
+			},
+			{
+				"id": "route_trigo_corta",
+				"name": "Senda del Trigo (Corta Adyacente)",
+				"partner_clan_id": "pacto_trigo",
+				"producer_region_id": "valles_trigo",
+				"player_hub_id": "campos_pavesa",
+				"mode": "land",
+				"resource": "food",
+				"base_amount": 10,
+				"base_gold": 4,
+				"sea_exposure_regions": [],
+				"enabled": true,
+				"last_producer_active": true
+			}
+		],
+		"vehicles": [
+			{
+				"id": 1,
+				"type": "cart",
+				"name": "Carreta #1",
+				"hp": 100,
+				"max_hp": 100,
+				"status": "operational",
+				"assigned_route_id": ""
+			},
+			{
+				"id": 2,
+				"type": "cart",
+				"name": "Carreta #2",
+				"hp": 100,
+				"max_hp": 100,
+				"status": "operational",
+				"assigned_route_id": ""
+			},
+			{
+				"id": 3,
+				"type": "ship",
+				"name": "Barco #3",
+				"hp": 100,
+				"max_hp": 100,
+				"status": "operational",
+				"assigned_route_id": ""
+			}
+		],
+		"trade_reports": [],
+		"next_vehicle_id": 4
+	},
+	"forum": {
+		"season_id": "S1-MUNDUS-CINERUM",
+		"world_id": "mundus_cinerum_01",
+		"clan_id": "clan_circulo_ceniza",
+		"player_id": "human_1",
+		"revision": 1,
+		"last_synced_revision": 1,
+		"last_sync_cycle": 1,
+		"sync_status": "synced",
+		"turn_phase": "action_window",
+		"active_cycle_locks": {},
+		"reconciled_conflicts_count": 0,
+		"next_thread_num": 3,
+		"threads": [
+			{
+				"id": "thr_1",
+				"season_id": "S1-MUNDUS-CINERUM",
+				"clan_id": "clan_circulo_ceniza",
+				"author_id": "inv_kaelen",
+				"author_name": "Consejo del Clan",
+				"author_role": "leader",
+				"category": "objective",
+				"tags": [
+					"Temporada",
+					"Prioridad"
+				],
+				"sync_state": "synced",
+				"title": "Objetivo de Temporada: Asegurar Puente de Caravana",
+				"body": "Despejar Puente de Caravana elimina el riesgo sobre nuestras rutas largas de Piedra (Minas de Ocre) y Madera (Puerto Salobre).",
+				"cycle": 1,
+				"pinned": true,
+				"replies": []
+			},
+			{
+				"id": "thr_2",
+				"season_id": "S1-MUNDUS-CINERUM",
+				"clan_id": "clan_circulo_ceniza",
+				"author_id": "inv_kaelen",
+				"author_name": "Cancillería de Ceniza",
+				"author_role": "officer",
+				"category": "diplomacy",
+				"tags": [
+					"Diplomacia",
+					"Pacto Espejo"
+				],
+				"sync_state": "synced",
+				"title": "Pacto espejo con Liga de Bruma y Pacto del Trigo",
+				"body": "Recordatorio: si un socio pierde su región productora, el recurso espejo se corta. Avisad aquí antes de atacar fronteras aliadas.",
+				"cycle": 1,
+				"pinned": false,
+				"replies": []
+			}
+		],
+		"pending_actions": []
+	},
+	"multi_human_session": {
+		"active_human_id": "human_1",
+		"host_player_id": "human_1",
+		"host_debug_enabled": true,
+		"players": {
+			"human_1": {
+				"player_id": "human_1",
+				"name": "Invocador Host",
+				"clan_id": "clan_circulo_ceniza",
+				"clan_name": "Círculo de Ceniza",
+				"clan_tag": "CC",
+				"clan_banner_id": "banner_nexus",
+				"banner_config": {
+					"banner_shape": "shield",
+					"banner_symbol": "banner_nexus",
+					"primary_color": "#234C52",
+					"secondary_color": "#C99A3B"
+				},
+				"connected": true,
+				"invocator": {
+					"invocator_name": "Invocador Host",
+					"profile_id": "ash_necromancer",
+					"mana": 75,
+					"max_mana": 100,
+					"essence": 30,
+					"bond": 4,
+					"max_bond": 8,
+					"action_points": 3,
+					"max_action_points": 3,
+					"secondary_affinity": "ash",
+					"attack_round_order": [
+						"front",
+						"ranged",
+						"flank"
+					],
+					"round_troop_plan": [
+						"osario_de_hueso",
+						"espirales_de_umbria",
+						"espectros_de_paso",
+						"senor_del_sudario"
+					],
+					"summons": [
+						{
+							"uid": 1,
+							"archetype_id": "base",
+							"line": "front",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 2,
+							"archetype_id": "base",
+							"line": "front",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 3,
+							"archetype_id": "ranged",
+							"line": "ranged",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 4,
+							"archetype_id": "flank",
+							"line": "flank",
+							"hp_ratio": 1.0
+						}
+					],
+					"next_uid": 5
+				}
+			},
+			"human_2": {
+				"player_id": "human_2",
+				"name": "Invocador 2",
+				"clan_id": "clan_pacto_brezo",
+				"clan_name": "Círculo de Ceniza",
+				"clan_tag": "CC",
+				"clan_banner_id": "banner_nexus",
+				"banner_config": {
+					"banner_shape": "shield",
+					"banner_symbol": "banner_nexus",
+					"primary_color": "#234C52",
+					"secondary_color": "#C99A3B"
+				},
+				"connected": true,
+				"invocator": {
+					"invocator_name": "Invocador 2",
+					"profile_id": "briar_druid",
+					"mana": 75,
+					"max_mana": 120,
+					"essence": 30,
+					"bond": 4,
+					"max_bond": 8,
+					"action_points": 3,
+					"max_action_points": 3,
+					"secondary_affinity": "ash",
+					"attack_round_order": [
+						"front",
+						"ranged",
+						"flank"
+					],
+					"round_troop_plan": [
+						"oso_de_corteza",
+						"espinas_de_brezo",
+						"acechadores_de_maleza",
+						"coloso_del_bosque"
+					],
+					"summons": [
+						{
+							"uid": 1,
+							"archetype_id": "base",
+							"line": "front",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 2,
+							"archetype_id": "base",
+							"line": "front",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 3,
+							"archetype_id": "ranged",
+							"line": "ranged",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 4,
+							"archetype_id": "flank",
+							"line": "flank",
+							"hp_ratio": 1.0
+						}
+					],
+					"next_uid": 5
+				}
+			},
+			"human_3": {
+				"player_id": "human_3",
+				"name": "Invocador 3",
+				"clan_id": "clan_forja_hierro",
+				"clan_name": "Círculo de Ceniza",
+				"clan_tag": "CC",
+				"clan_banner_id": "banner_nexus",
+				"banner_config": {
+					"banner_shape": "shield",
+					"banner_symbol": "banner_nexus",
+					"primary_color": "#234C52",
+					"secondary_color": "#C99A3B"
+				},
+				"connected": true,
+				"invocator": {
+					"invocator_name": "Invocador 3",
+					"profile_id": "forge_engineer",
+					"mana": 75,
+					"max_mana": 105,
+					"essence": 30,
+					"bond": 4,
+					"max_bond": 8,
+					"action_points": 3,
+					"max_action_points": 3,
+					"secondary_affinity": "ash",
+					"attack_round_order": [
+						"front",
+						"ranged",
+						"flank"
+					],
+					"round_troop_plan": [
+						"bastion_mecanico",
+						"balista_de_laton",
+						"rotores_de_asalto",
+						"titan_de_vapor"
+					],
+					"summons": [
+						{
+							"uid": 1,
+							"archetype_id": "base",
+							"line": "front",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 2,
+							"archetype_id": "base",
+							"line": "front",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 3,
+							"archetype_id": "ranged",
+							"line": "ranged",
+							"hp_ratio": 1.0
+						},
+						{
+							"uid": 4,
+							"archetype_id": "flank",
+							"line": "flank",
+							"hp_ratio": 1.0
+						}
+					],
+					"next_uid": 5
+				}
+			}
+		}
+	},
+	"runtime_balance_overrides": {
+		"essence": {},
+		"weather": {},
+		"troop_stats": {}
+	},
+	"reports": [],
+	"chronicles": [
+		"[T1·C1] SESIÓN MULTIJUGADOR: 3 jugadores humanos conectados contra la IA (Host: human_1).",
+		"[T1·C1] 3 rutas espejo activas (2 Carretas · 1 Barco). Puente de Caravana está en disputa.",
+		"[T1·C1] Temporada 1 iniciada en Zora. Base del Clan establecida en Bastión de Ceniza."
+	]
+}

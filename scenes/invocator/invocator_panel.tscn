@@ -1,0 +1,332 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/invocator/invocator_panel.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://art/portraits/invocator_portrait.svg" id="2_portrait"]
+
+[node name="InvocatorPanel" type="ScrollContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+script = ExtResource("1_script")
+
+[node name="Pad" type="MarginContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="Content" type="VBoxContainer" parent="Pad"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="TopHeroSplit" type="BoxContainer" parent="Pad/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="HeroLeftCol" type="VBoxContainer" parent="Pad/Content/TopHeroSplit"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 8
+
+[node name="FullBodyCard" type="PanelContainer" parent="Pad/Content/TopHeroSplit/HeroLeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroLeftCol/FullBodyCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="FullBodyCaption" type="Label" parent="Pad/Content/TopHeroSplit/HeroLeftCol/FullBodyCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+autowrap_mode = 3
+text = "NIGROMANTE DE CENIZA · COSECHA DE CENIZA"
+
+[node name="FullBodyPortrait" type="TextureRect" parent="Pad/Content/TopHeroSplit/HeroLeftCol/FullBodyCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(260, 390)
+layout_mode = 2
+size_flags_horizontal = 3
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArchetypeGalleryCard" type="PanelContainer" parent="Pad/Content/TopHeroSplit/HeroLeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroLeftCol/ArchetypeGalleryCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="GalleryHeader" type="Label" parent="Pad/Content/TopHeroSplit/HeroLeftCol/ArchetypeGalleryCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "PLANTEL (6 ARQUETIPOS)"
+
+[node name="ArchetypeGalleryGrid" type="GridContainer" parent="Pad/Content/TopHeroSplit/HeroLeftCol/ArchetypeGalleryCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 5
+columns = 3
+
+[node name="HeroRightCol" type="VBoxContainer" parent="Pad/Content/TopHeroSplit"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="HeaderCard" type="PanelContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol"]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Portrait" type="TextureRect" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("2_portrait")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Info" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="TitleRow" type="HBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ClassEmblem" type="TextureRect" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/TitleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="InvocatorTitle" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/TitleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "KAELEN, TEJEDOR DE CENIZA"
+
+[node name="ToggleFullBodyBtn" type="Button" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/TitleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 32)
+layout_mode = 2
+text = "Ocultar Arte"
+
+[node name="StatsLabel" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Maná 75/100 · Esencia 30 · Vínculo 4/8"
+
+[node name="ArchetypeRow" type="HBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ArchLbl" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/ArchetypeRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Arquetipo:"
+
+[node name="ArchetypeOption" type="OptionButton" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/ArchetypeRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="ArchetypeSummary" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "Rasgo de arquetipo"
+
+[node name="AffinityRow" type="HBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AffLbl" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/AffinityRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Afinidad:"
+
+[node name="AffinityOption" type="OptionButton" parent="Pad/Content/TopHeroSplit/HeroRightCol/HeaderCard/Row/Info/AffinityRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="RoundOrderCard" type="PanelContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/RoundOrderCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RoundOrderTitle" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/RoundOrderCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "ORDEN DE RONDAS EN ATAQUE (ESTILO EMPIRE STRIKE)"
+
+[node name="RoundOrderRow" type="HBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/RoundOrderCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RoundOrderOption" type="OptionButton" parent="Pad/Content/TopHeroSplit/HeroRightCol/RoundOrderCard/VBox/RoundOrderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="RoundHintLabel" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/RoundOrderCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+text = "Contras: Distancia (+35%) > Frente (+35%) > Flanco (+40%) > Distancia. Elige quién abre la Ronda 1."
+
+[node name="TroopsSummaryCard" type="PanelContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/TroopsSummaryCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TroopsCapHeader" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/TroopsSummaryCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+text = "MIS TROPAS · CAPACIDAD 4 / 8 UDS"
+
+[node name="TroopsTypeGrid" type="GridContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/TroopsSummaryCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 2
+
+[node name="MyRegionsCard" type="PanelContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/MyRegionsCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="MyRegionsHeader" type="Label" parent="Pad/Content/TopHeroSplit/HeroRightCol/MyRegionsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+text = "MIS REGIONES Y GUARNICIONES (VISTA RISK)"
+
+[node name="MyRegionsBox" type="VBoxContainer" parent="Pad/Content/TopHeroSplit/HeroRightCol/MyRegionsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="LowerSplit" type="BoxContainer" parent="Pad/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="AltarCol" type="VBoxContainer" parent="Pad/Content/LowerSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="AltarHeader" type="Label" parent="Pad/Content/LowerSplit/AltarCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ALTAR DE INVOCACIÓN"
+
+[node name="SummonList" type="VBoxContainer" parent="Pad/Content/LowerSplit/AltarCol"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FormationCol" type="VBoxContainer" parent="Pad/Content/LowerSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="FormationHeader" type="Label" parent="Pad/Content/LowerSplit/FormationCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "FORMACIÓN POR LÍNEAS (F · D · Fl)"
+
+[node name="FormationBox" type="VBoxContainer" parent="Pad/Content/LowerSplit/FormationCol"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="IncursionsCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/IncursionsCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Pad/Content/IncursionsCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "INCURSIONES DEL INVOCADOR (RIESGO-RECOMPENSA)"
+
+[node name="IncursionStatusLabel" type="Label" parent="Pad/Content/IncursionsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+text = "Sin incursión activa."
+
+[node name="IncursionsList" type="VBoxContainer" parent="Pad/Content/IncursionsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RitualsCard" type="PanelContainer" parent="Pad/Content"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Pad/Content/RitualsCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Pad/Content/RitualsCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = "RITUALES GLOBALES (ALTA MAGIA)"
+
+[node name="RitualsList" type="VBoxContainer" parent="Pad/Content/RitualsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6

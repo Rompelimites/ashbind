@@ -1,0 +1,293 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/map/map_panel.gd" id="1_panel"]
+[ext_resource type="Script" path="res://scenes/map/map_canvas.gd" id="2_canvas"]
+[ext_resource type="Texture2D" path="res://art/ui/icon_base.svg" id="3_base"]
+
+[node name="MapPanel" type="VBoxContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 6
+script = ExtResource("1_panel")
+
+[node name="BaseBannerPanel" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="BaseBannerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Icon" type="TextureRect" parent="BaseBannerPanel/Row"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+texture = ExtResource("3_base")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BaseBanner" type="Label" parent="BaseBannerPanel/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "BASE DEL CLAN: Bastión de Ceniza · ACTIVA"
+
+[node name="CameraBar" type="HFlowContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 4
+
+[node name="ZoomOutBtn" type="Button" parent="CameraBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 32)
+layout_mode = 2
+text = "−"
+
+[node name="ZoomLabel" type="Label" parent="CameraBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+text = "100% · Vista General"
+
+[node name="ZoomInBtn" type="Button" parent="CameraBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 32)
+layout_mode = 2
+text = "+"
+
+[node name="FitViewBtn" type="Button" parent="CameraBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(74, 32)
+layout_mode = 2
+text = "Encuadre"
+
+[node name="FocusBtn" type="Button" parent="CameraBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 32)
+layout_mode = 2
+text = "Enfocar"
+
+[node name="LabelsModeBtn" type="Button" parent="CameraBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 32)
+layout_mode = 2
+text = "Mapa: Limpio"
+
+[node name="MapBodyBox" type="BoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="MapFrame" type="PanelContainer" parent="MapBodyBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.65
+
+[node name="MapCanvas" type="Control" parent="MapBodyBox/MapFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_minimum_size = Vector2(280, 270)
+script = ExtResource("2_canvas")
+
+[node name="InspectorScroll" type="ScrollContainer" parent="MapBodyBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.0
+horizontal_scroll_mode = 0
+
+[node name="InspectorCard" type="PanelContainer" parent="MapBodyBox/InspectorScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RegionTitle" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+autowrap_mode = 3
+text = "PUENTE DE CARAVANA"
+
+[node name="RegionMeta" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Guarnición Errante · Cruce Fluvial"
+
+[node name="TruceBanner" type="PanelContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="TruceLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/TruceBanner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "PROTECCIÓN ACTIVA"
+
+[node name="YieldsLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Producción/ciclo"
+
+[node name="SubzonesCard" type="PanelContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/SubzonesCard"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="SubzonesTitle" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/SubzonesCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "CONTROL REGIONAL Y SUBZONAS"
+
+[node name="SubzonesBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/SubzonesCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TradeInfoLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Información comercial"
+
+[node name="GarrisonLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Guarnición"
+
+[node name="SiegeBannersLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = ""
+
+[node name="StatusLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = "Estado táctico"
+
+[node name="ScoutButton" type="Button" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+clip_text = true
+text = "Explorar formación (-1 AP)"
+
+[node name="AttackOrderBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="AttackOrderLabel" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/AttackOrderBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Orden de rondas al atacar (R1 -> R2 -> R3):"
+
+[node name="AttackOrderOption" type="OptionButton" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/AttackOrderBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+clip_text = true
+
+[node name="ActionButton" type="Button" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+clip_text = true
+text = "Lanzar Asalto Asíncrono"
+
+[node name="SecondaryActionBtn" type="Button" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+clip_text = true
+text = "Devolver al Clan Socio"
+
+[node name="ReinforceCard" type="PanelContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/ReinforceCard"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="ReinforceTitle" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/ReinforceCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "REFUERZOS EN TRÁNSITO (despachar guarnición)"
+
+[node name="ReinforceRow" type="HBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/ReinforceCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ReinforceTargetOption" type="OptionButton" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/ReinforceCard/VBox/ReinforceRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+
+[node name="ReinforceSendBtn" type="Button" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/ReinforceCard/VBox/ReinforceRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(124, 36)
+layout_mode = 2
+text = "Enviar Refuerzo"
+
+[node name="DirectManageCard" type="PanelContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/DirectManageCard"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="DirectManageTitle" type="Label" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/DirectManageCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+text = "GESTIÓN DIRECTA EN ESTA REGIÓN"
+
+[node name="DirectManageBox" type="VBoxContainer" parent="MapBodyBox/InspectorScroll/InspectorCard/VBox/DirectManageCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
